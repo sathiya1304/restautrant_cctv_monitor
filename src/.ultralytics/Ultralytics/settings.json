@@ -1,0 +1,21 @@
+{
+  "settings_version": "0.0.6",
+  "datasets_dir": "D:\\hotel_mood_monitering\\datasets",
+  "weights_dir": "weights",
+  "runs_dir": "runs",
+  "uuid": "997341394e25ce29e3afd1b450911ca8a84da8581cc1650a401b64dd04137311",
+  "sync": true,
+  "api_key": "",
+  "openai_api_key": "",
+  "clearml": true,
+  "comet": true,
+  "dvc": true,
+  "hub": true,
+  "mlflow": true,
+  "neptune": true,
+  "raytune": true,
+  "tensorboard": false,
+  "wandb": false,
+  "vscode_msg": true,
+  "openvino_msg": true
+}

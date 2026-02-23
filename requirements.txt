@@ -1,0 +1,10 @@
+ultralytics
+lap>=0.5.12
+opencv-python
+mediapipe
+yt-dlp
+numpy
+# Optional: emotion classification module
+# deepface
+# Optional: advanced DearPyGui windowing (can be unstable on some Windows systems)
+# dearpygui
